@@ -25,5 +25,7 @@ for DB in "$TEMPLATE_DB_NAME" "$POSTGRES_DB"; do
         CREATE EXTENSION IF NOT EXISTS postgis_tiger_geocoder;
         
         CREATE EXTENSION IF NOT EXISTS pgroonga;
+
+        CREATE EXTENSION IF NOT EXISTS vector;
 EOSQL
 done

@@ -5,3 +5,5 @@ services:
       dockerfile: Dockerfile
     environment:
       POSTGRES_PASSWORD: examplepassword
+    volumes:
+      - ./test_scripts.sh:/test_scripts.sh
